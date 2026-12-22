@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+data/
+results/**/*.csv
+results/**/*.png
+!results/.gitkeep
+!results/smoke/*.csv
+!results/smoke/*.png
+
